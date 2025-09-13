@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+
+box-sizing: border-box;
+}
+
+:root{
+    --main-bg-color : #0D0D0D;
+    --display-screen: #3d3c3c;
+    --number-btn:#0AFFEF;
+    --operator-btn:#e7e1e1;
+    --equal-btn:#333232;
+    --text-color:#ffffff;
+}
+body{
+    background-color: var(--main-bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 80px;
+}
+
+.cal-main{
+    width: 350px;
+    height: 600px;
+    background-color: var(--display-screen);
+    box-shadow:  2px 2px 10px #ffffff ,-2px -2px 10px #ffffff ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    border-radius: 10px;
+}
+
+ .cal-main input{
+    width: 60%;
+    height: 60px;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: right;
+     border: 2px solid transparent;
+    cursor: pointer;
+    outline:none;
+    color: #0D0D0D;
+    
+}
+input::placeholder{
+    color: black;
+}
+
+
+
+.cal-main h2{
+    font-size: 3rem;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.cal-main button{
+    width: 40px;
+    height:40px;
+    background-color: var(--operator-btn);
+    border-radius: 5px;
+    font-size: 1rem;
+    border: 1px solid transparent;
+}
+.row{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap:20px;
+    
+}
+
+#equal{
+    width: 100px;
+   background-color: var(--equal-btn);
+   color: var(--text-color);
+   font-size: 1.8rem;
+   box-shadow: 0.5px 0.5px 1px white,-0.5px -0.5px 1px white;
+}
